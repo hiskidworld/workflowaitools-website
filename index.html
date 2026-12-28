@@ -113,7 +113,7 @@
      call watTrack(...) so events flow to GA4 the moment it is on.
      ============================================================ -->
 <script>
-window.WAT_ANALYTICS_ID = ""; /* ← paste GA4 Measurement ID here, e.g. "G-XXXXXXXXXX" */
+window.WAT_ANALYTICS_ID = "G-SFBRSPKQKG"; /* ← paste GA4 Measurement ID here, e.g. "G-XXXXXXXXXX" */
 window.watTrack = function(eventName, params){
   if (window.gtag) { window.gtag('event', eventName, params || {}); }
 };
