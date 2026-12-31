@@ -708,9 +708,10 @@ footer .soc-ico{width:15px;height:15px;vertical-align:-2px;margin-right:6px}
         <nav class="find-reel hero-anim" style="--hd:4" id="findReel" aria-label="Find links by post">
           <div class="find-reel-head"><h2>Find by post</h2><span>Newest first</span></div>
           <div id="findReelList">
-            <a class="find-reel-row" href="#reel-3" data-open-group="1" data-track="find_by_reel" data-tool="40 Antigravity Skills: 18 verified links"><span class="find-reel-num">#3</span><span class="find-reel-main"><b>40 Antigravity Skills: 18 verified links</b><small>Carousel • December 2026 · 18 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
-            <a class="find-reel-row" href="#reel-2" data-open-group="2" data-track="find_by_reel" data-tool="8 Tools for Muse Videos: links and setup"><span class="find-reel-num">#2</span><span class="find-reel-main"><b>8 Tools for Muse Videos: links and setup</b><small>Carousel • December 2026 · 8 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
-            <a class="find-reel-row" href="#reel-1" data-open-group="0" data-track="find_by_reel" data-tool="Free offers ending this week"><span class="find-reel-num">#1</span><span class="find-reel-main"><b>Free offers ending this week</b><small>Offers I mention in my videos · 5 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
+            <a class="find-reel-row" href="#reel-4" data-open-group="0" data-track="find_by_reel" data-tool="TinyASR: Free Offline Voice to Text"><span class="find-reel-num">#4</span><span class="find-reel-main"><b>TinyASR: Free Offline Voice to Text</b><small>Reel • December 2026 · 2 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
+            <a class="find-reel-row" href="#reel-3" data-open-group="2" data-track="find_by_reel" data-tool="40 Antigravity Skills: 18 verified links"><span class="find-reel-num">#3</span><span class="find-reel-main"><b>40 Antigravity Skills: 18 verified links</b><small>Carousel • December 2026 · 18 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
+            <a class="find-reel-row" href="#reel-2" data-open-group="3" data-track="find_by_reel" data-tool="8 Tools for Muse Videos: links and setup"><span class="find-reel-num">#2</span><span class="find-reel-main"><b>8 Tools for Muse Videos: links and setup</b><small>Carousel • December 2026 · 8 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
+            <a class="find-reel-row" href="#reel-1" data-open-group="1" data-track="find_by_reel" data-tool="Free offers ending this week"><span class="find-reel-num">#1</span><span class="find-reel-main"><b>Free offers ending this week</b><small>Offers I mention in my videos · 5 links</small></span><span class="find-reel-go" aria-hidden="true">↓</span></a>
           </div>
         </nav>
         <div class="search-hints" aria-label="Popular searches">
@@ -756,7 +757,7 @@ footer .soc-ico{width:15px;height:15px;vertical-align:-2px;margin-right:6px}
             <h4>40 Antigravity Skills: 18 verified links</h4>
             <p>The verified repo links behind the carousel, with honest notes on which packs are official and which are community made.</p>
             <div class="latest-actions">
-              <button class="btn btn-primary" type="button" data-open-group="1" data-track="latest_open_links" data-tool="40 Antigravity Skills: 18 verified links">Get the links ↓</button>
+              <button class="btn btn-primary" type="button" data-open-group="2" data-track="latest_open_links" data-tool="40 Antigravity Skills: 18 verified links">Get the links ↓</button>
               <a class="btn btn-ghost" href="https://www.instagram.com/workflow_aitools/" rel="noopener">See it on Instagram ↗</a>
             </div>
           </article>
@@ -765,7 +766,7 @@ footer .soc-ico{width:15px;height:15px;vertical-align:-2px;margin-right:6px}
             <h4>8 Tools for Muse Videos</h4>
             <p>FFmpeg, HyperFrames, Remotion, GSAP, Piper and more, each with the exact setup command to copy.</p>
             <div class="latest-actions">
-              <button class="btn btn-primary" type="button" data-open-group="2" data-track="latest_open_links" data-tool="8 Tools for Muse Videos">Get the links ↓</button>
+              <button class="btn btn-primary" type="button" data-open-group="3" data-track="latest_open_links" data-tool="8 Tools for Muse Videos">Get the links ↓</button>
               <a class="btn btn-ghost" href="https://www.instagram.com/workflow_aitools/" rel="noopener">See it on Instagram ↗</a>
             </div>
           </article>
@@ -1040,6 +1041,12 @@ var toast=document.getElementById('toast'), toastTimer;
 function showToast(msg,ms){ toast.textContent=msg; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(function(){toast.classList.remove('show')},ms||1800); }
 /* ============ VIDEO LINKS: repos, sites & offers from videos ============ */
 var VIDEO_LINKS=[
+ {title:"TinyASR: Free Offline Voice to Text",reel:4,meta:"Reel • December 2026",badge:"Latest reel",
+  note:"TinyASR is a developer library, not a ready consumer app. The demo runs in your browser. Hindi pack is about 30 MB. Apache 2.0 licence, commercial use allowed.",
+  items:[
+   {n:"TinyASR Live Demo",t:"site",u:"https://dkaraush.github.io/tinyasr/web/",d:"Try free offline voice to text in 75 languages, including Hindi, right in your browser."},
+   {n:"TinyASR GitHub",t:"repo",u:"https://github.com/dkaraush/tinyasr",d:"Source code and setup for developers. Apache 2.0 licence."}
+  ]},
  {title:"Free offers ending this week",reel:1,meta:"Offers I mention in my videos",badge:"Ending soon",urgent:true,
   note:"Offer buttons go to the official offer page, not a homepage. Santa Voice has no separate offer page, so its button opens ChatGPT, where you turn it on. Read the catch before you claim. Expired offers are removed from this list automatically.",
   items:[
